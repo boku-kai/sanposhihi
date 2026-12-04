@@ -1,0 +1,53 @@
+{
+ "id": "w203",
+ "repo": "sanposhihi",
+ "repository": "https://github.com/boku-kai/sanposhihi",
+ "title": "爨宝子碑",
+ "writer": "",
+ "script": "楷書",
+ "era": "東晋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E7%88%A8%E5%AF%B6%E5%AD%90%E7%A2%91.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%E7%88%A8%E5%AF%B6%E5%AD%90%E7%A2%91.jpg",
+   "width": 1063,
+   "height": 2639,
+   "license": "Public domain",
+   "artist": "AnonymousUnknown author",
+   "credit": "https://www.shuge.org/ebook/cbzb/",
+   "description": "​東晉墓誌銘《爨寶子碑》拓片",
+   "date": "2020-02-22 01:14:24"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w203",
+   "title": "爨宝子碑 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E7%88%A8%E5%AF%B6%E5%AD%90%E7%A2%91.jpg",
+   "credit": "Wikimedia Commons 「爨寶子碑.jpg」 AnonymousUnknown author / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w203/images/001.jpg",
+     "thumb": "books/cm-w203/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 1063,
+     "height": 2639,
+     "rect": [
+      15,
+      38,
+      1031,
+      2582
+     ]
+    }
+   ]
+  }
+ ]
+}
